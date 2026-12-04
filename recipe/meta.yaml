@@ -1,5 +1,5 @@
 {% set name = "django-allauth" %}
-{% set version = "65.23.0" %}
+{% set version = "65.23.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/django_allauth-{{ version }}.tar.gz
-  sha256: 5e8ca636ef95bd8dc50d715f1f803b79f8121381eb96d243926e0a407c39283c
+  sha256: 58388ee5b48b35f55c1cee975ca29056f0566fad91713ed07a2ed9a1016694cd
 
 build:
   noarch: python
