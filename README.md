@@ -3,17 +3,17 @@ About django-allauth-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/django-allauth-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/pennersr/django-allauth
+Home: https://allauth.org/
 
 Package license: MIT
 
-Summary: Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication
+Summary: Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication.
 
-Development: https://github.com/pennersr/django-allauth
+Development: https://codeberg.org/allauth/django-allauth
 
-Documentation: https://django-allauth.readthedocs.io/en/latest/
+Documentation: https://docs.allauth.org/en/latest/
 
-Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication
+Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication.
 
 Current build status
 ====================

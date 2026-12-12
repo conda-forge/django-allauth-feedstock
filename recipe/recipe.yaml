@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/prefix-dev/recipe-format/main/schema.json
+schema_version: 1
+
+context:
+  version: "65.23.1"
+
+package:
+  name: django-allauth
+  version: ${{ version }}
+
+source:
+  url: https://files.pythonhosted.org/packages/source/d/django-allauth/django_allauth-${{ version }}.tar.gz
+  sha256: 58388ee5b48b35f55c1cee975ca29056f0566fad91713ed07a2ed9a1016694cd
+
+build:
+  number: 1
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - pip
+    - setuptools >=75.3.0
+  run:
+    - python >=${{ python_min }}
+    - django >=4.2.16
+    - asgiref >=3.8.1
+
+tests:
+  - python:
+      imports:
+        - allauth
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  homepage: https://allauth.org
+  license: MIT
+  license_file: LICENSE
+  summary: Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication.
+  description: |
+    Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication.
+  repository: https://codeberg.org/allauth/django-allauth
+  documentation: https://docs.allauth.org/en/latest/
+
+extra:
+  recipe-maintainers:
+    - rxm7706
+    - jacksund
+    - cshaley
+    - sannykr
