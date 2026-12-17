@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "65.23.1"
+  version: "65.23.2"
 
 package:
   name: django-allauth
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-allauth/django_allauth-${{ version }}.tar.gz
-  sha256: 58388ee5b48b35f55c1cee975ca29056f0566fad91713ed07a2ed9a1016694cd
+  sha256: cd5be8fee121e25c67646cbf2ea1bfe4dde44553977829c1881087b65ed05c5f
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
